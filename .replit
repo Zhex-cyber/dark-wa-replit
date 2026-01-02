@@ -1,0 +1,8 @@
+language = "bash"
+run = "python3 main.py"
+
+[packager]
+language = "nodejs"
+
+[env]
+DISPLAY = ":99"
